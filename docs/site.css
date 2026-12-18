@@ -894,12 +894,29 @@ nav a{font-size:10.5px}
 .ear-chart,.ear-choices,.ear-link,.contributions a,.quick-pair{display:none}
 }
 
-.byline,.byline a{display:flex;align-items:center;gap:11px}
-.byline{color:#72918a;margin:15px 0 17px;font-size:15px;line-height:1.3}
-.byline a{color:#096353;gap:5px;font-weight:580}
-.byline a:last-child{font-size:13px;font-weight:500}
-.byline .ico{transform:rotate(-45deg)}
-.byline a:hover,footer a[rel=author]:hover{text-decoration:underline;text-underline-offset:3px}
+.byline,.research-links,.research-links a,.reference .cite,.reference .cite a,.ref-links a{display:flex;align-items:center}
+.byline{color:var(--brand);margin:16px 0 18px;gap:13px;flex-wrap:wrap;font-size:15px;line-height:1.3}
+.byline>a{font-weight:590;white-space:nowrap}
+.research-links{gap:7px}
+.research-links a{gap:5px;border:1px solid #bfcec6;background:#fff;border-radius:7px;padding:7px 10px;line-height:1.2;color:#135d50;font-weight:600;font-size:13px}
+.research-links a:hover{background:#e6f2ed;border-color:#599589}
+.research-links .ico{width:15px;height:15px}
+.byline>a:hover,footer a[rel=author]:hover,.ref-links a:hover,.cite a:hover{text-decoration:underline;text-underline-offset:3px}
+.reference{padding-bottom:45px}
+.reference h2{font-size:clamp(30px,3.1vw,39px);max-width:930px}
+.reference .authors{display:flex;align-items:center;gap:10px;color:var(--sub);margin:12px 0 26px;font-size:15px}
+.ref-columns{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:5%;align-items:start}
+.ref-columns h3{font-size:17px;color:var(--ever)}
+.ref-columns p{margin-top:11px;line-height:1.65;color:#30433f}
+.ref-columns aside{background:#eef3ef;padding:20px 22px;border:1px solid #d9e3dc;border-radius:13px}
+.reference .cite{justify-content:space-between;gap:10px}
+.reference .cite a,.ref-links a{gap:6px;color:var(--brand);font-weight:600;font-size:13px}
+.reference .cite .ico{transform:rotate(90deg)}
+.ref-links .ico{transform:rotate(-45deg)}
+.ref-links{border-top:1px solid #d2ddd7;display:grid;gap:11px;padding-top:14px}
+.reference pre{font:12.5px/1.56 var(--mono);margin:14px 0 16px;white-space:pre-wrap;overflow-wrap:anywhere;color:#254640;user-select:all}
 footer a[rel=author]{display:inline;color:var(--brand);font-weight:550}
-@media(max-width:700px){.byline{margin:13px 0;font-size:14px}}
+@media(max-width:850px){.ref-columns{grid-template-columns:1fr;gap:21px}.reference{padding-bottom:30px}}
+@media(max-width:700px){.byline{margin:14px 0;font-size:14px;gap:11px}.ref-columns aside{padding:16px}.ref-columns p{font-size:15px}}
+@media(max-width:420px){.byline{flex-direction:column;align-items:flex-start}.research-links a{padding:7px 9px}}
 @media(prefers-reduced-motion:reduce){html:focus-within{scroll-behavior:auto}}

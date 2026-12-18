@@ -36,6 +36,8 @@
   <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V4M5 11l7-7 7 7"/></symbol>
   <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4q3-2 7 0t7 0v10q-3 2-7 0t-7 0"/></symbol>
   <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.7"/><path d="m15 15 6 6"/></symbol>
+  <symbol id="i-set" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5M17 7l5 5-5 5M14 4l-4 16"/></symbol>
  </defs>
 </svg>
 <a href="#main" class="skiplink">Skip to the paper overview</a>
@@ -52,9 +54,13 @@
   <div class="mast">
    <div class="paper-intro">
     <h1 id="title">Do full-duplex assistants search when needed and deliver correct answers <em>in time?</em></h1>
-    <div class="byline"><a href="https://sunggukcha.github.io/" rel="author">Sungguk Cha</a>
-     <span aria-hidden="true">·</span>
-     <a href="https://github.com/sunggukcha/aicc-bench">GitHub <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    <div class="byline">
+     <a href="https://sunggukcha.github.io/" rel="author">Sungguk Cha</a>
+     <div class="research-links" role="group" aria-label="Research materials">
+      <a href="#paper" aria-label="Paper abstract and citation" title="Abstract and citation"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg>Paper</a>
+      <a href="https://huggingface.co/datasets/sungguk/aicc-bench" aria-label="Dataset on Hugging Face"><svg class="ico" aria-hidden="true"><use href="#i-set"/></svg>Dataset</a>
+      <a href="https://huggingface.co/datasets/sungguk/aicc-bench/tree/main/scripts" aria-label="Evaluation code on Hugging Face"><svg class="ico" aria-hidden="true"><use href="#i-code"/></svg>Code</a>
+     </div>
     </div>
     <p>Two assistants can make opposite search decisions on the same follow-up and both be right. A caller can hear “Sure” almost instantly and still be waiting for the answer when they speak again.</p>
     <p><strong>AI Contact Center (AICC) Bench</strong> replays the same caller audio to assistants that can listen and speak at once. We track what evidence each assistant had when it chose whether to search, then score what it actually said by each deadline.</p>
@@ -409,6 +415,30 @@
     <p>All three full-duplex systems used Qwen4-35B-A3B as their reader. Both cascades streamed synthesized speech. System outputs, grades and timestamps are drawn from recorded evaluations.</p></div>
    </div>
   </details>
+ </section>
+ <section class="section reference" id="paper" aria-labelledby="ref-heading">
+  <p class="section-mark"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg> Paper &amp; citation</p>
+  <h2 id="ref-heading">AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?</h2>
+  <p class="authors">Sungguk Cha <span aria-hidden="true">·</span> 2026 <span aria-hidden="true">·</span> Preprint</p>
+  <div class="ref-columns">
+   <div><h3>Abstract</h3>
+    <p>Two voice assistants can make opposite search decisions on the same follow-up and both be right. They can also start speaking at the same time and deliver the answer seconds apart. We introduce AICC Bench, a full-duplex dialogue benchmark that tracks the evidence available at each search decision and scores the answer heard by each deadline. Its 1,092 scripted English calls span web queries and six software products. For the same web follow-ups across different retrieval histories, one more search raises a text reader&#x27;s accuracy by 36 percentage points when earlier results lack the required evidence and by less than one point when they contain it. Yet each of three full-duplex assistants skips retrieval on over a fifth of web questions with missing evidence. Pooling the three assistants&#x27; replies across both collections, we find that only half of the correct answers arrive within five seconds of question end, even though over three quarters of the late replies begin by two seconds. AICC Bench reveals when another search can help and when a prompt reply still leaves the caller waiting.</p>
+   </div>
+   <aside aria-label="Citation and materials">
+    <div class="cite"><h3>BibTeX</h3><a href="./aicc-bench.bib" download>Download .bib <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+    <pre><code>@misc{cha2026aiccbench,
+  title = {{AICC Bench}: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?},
+  author = {Cha, Sungguk},
+  year = {2026},
+  url = {https://sunggukcha.github.io/aicc-bench/}
+}</code></pre>
+    <div class="ref-links">
+     <a href="https://huggingface.co/datasets/sungguk/aicc-bench">Caller audio &amp; annotations <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+     <a href="https://huggingface.co/datasets/sungguk/aicc-bench/tree/main/scripts">Replay, scoring &amp; analysis code <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+     <a href="https://github.com/sunggukcha/aicc-bench">Demo source on GitHub <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+   </aside>
+  </div>
  </section>
 </main>
 <footer class="wrap"><span>AICC Bench <span class="divider">/</span> Research project by <a href="https://sunggukcha.github.io/" rel="author">Sungguk Cha</a></span><a href="#top">Back to top <svg class="ico"><use href="#i-up"/></svg></a></footer>

@@ -2,7 +2,7 @@
 
 **Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?**
 
-[Sungguk Cha](https://sunggukcha.github.io/) · [Open the interactive demo](https://sunggukcha.github.io/aicc-bench/)
+[Sungguk Cha](https://sunggukcha.github.io/) · [Interactive demo](https://sunggukcha.github.io/aicc-bench/) · [Paper and citation](https://sunggukcha.github.io/aicc-bench/#paper) · [Dataset](https://huggingface.co/datasets/sungguk/aicc-bench) · [Evaluation code](https://huggingface.co/datasets/sungguk/aicc-bench/tree/main/scripts)
 
 Two assistants can make opposite search decisions on the same follow-up and both be right. A fast first word can also leave the caller waiting for an answer. AICC Bench tracks the evidence available at each decision and the words spoken by each deadline.
 
@@ -20,6 +20,6 @@ The project site is static. From this repository, run `python3 -m http.server 80
 
 ## Material and attribution
 
-This repository contains the interactive demo, selected study recordings, transcripts and aggregate results. The benchmark data and evaluation toolkit are being prepared separately.
+This repository contains the interactive demo, selected study recordings, transcripts and aggregate results. The [Hugging Face dataset](https://huggingface.co/datasets/sungguk/aicc-bench) contains 10,332 calls and the [replay, scoring and analysis scripts](https://huggingface.co/datasets/sungguk/aicc-bench/tree/main/scripts). It covers training, timing calibration and held-out evaluation. Follow the [reconstruction guide](https://huggingface.co/datasets/sungguk/aicc-bench/blob/main/scripts/README.md) to restore source-dependent answer fields before grading.
 
 The English caller voices were synthesized for the study. All assistant recordings come from model runs. Automated transcripts can contain errors. The displayed source facts are paraphrased. The study uses [MS MARCO](https://microsoft.github.io/msmarco/) for Web and product documentation for Docs. See the [MS MARCO research terms](https://microsoft.github.io/msmarco/Notice.html). The site does not distribute the upstream search collections.
